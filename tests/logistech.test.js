@@ -3,6 +3,8 @@
  * Testing all critical components: Singleton, Binary Search, Queue, Stack, Backtracking
  */
 
+/* global describe, test, expect, beforeEach */
+
 import { WarehouseController } from '../src/controllers/WarehouseController.js';
 import { Package } from '../src/models/Package.js';
 import { StorageBin } from '../src/models/StorageBin.js';

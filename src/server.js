@@ -21,7 +21,7 @@ import logger from './utils/Logger.js';
  */
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 9000;
 
 // Middleware
 app.use(express.json());
@@ -446,7 +446,7 @@ app.use((req, res) => {
 /**
  * Global error handler
  */
-app.use((err, req, res, next) => {
+app.use((err, req, res, _next) => {
   logger.error('Unhandled error', { 
     error: err.message, 
     stack: err.stack,

@@ -102,6 +102,7 @@ async function runDemo() {
     console.log(`  Dock stack size: ${warehouse.loadingDock.size()}`);
     
     // Load truck
+    // eslint-disable-next-line no-unused-vars
     const truckA = warehouse.getTruck('TRUCK-001', 1000);
     const loaded = await warehouse.loadTruckFromDock('TRUCK-001', 2);
     console.log(`  Loaded packages: ${loaded.map(p => p.trackingId).join(', ')}`);
@@ -112,6 +113,7 @@ async function runDemo() {
     console.log('📋 TEST 4: Backtracking Algorithm (Cargo Optimization)');
     console.log('─'.repeat(60));
     
+    // eslint-disable-next-line no-unused-vars
     const truck2 = warehouse.getTruck('TRUCK-002', 400);
     
     const cargoPackages = [
@@ -136,6 +138,7 @@ async function runDemo() {
     console.log('📋 TEST 5: Rollback Load Mechanism');
     console.log('─'.repeat(60));
     
+    // eslint-disable-next-line no-unused-vars
     const truck3 = warehouse.getTruck('TRUCK-003', 200);
     const rollbackPackages = [
       new Package('ROLLBACK-001', 80),
